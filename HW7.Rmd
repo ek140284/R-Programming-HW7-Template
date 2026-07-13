@@ -1,0 +1,61 @@
+---
+title: "【記事の見出しに差し替え】"
+author: "【氏名（学籍番号）に差し替え】"
+date: "2026-07-25【提出日に差し替え】"
+output:
+  html_document:
+    self_contained: true
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,        # 記事なのでコードは見せない
+  message = FALSE,
+  warning = FALSE,
+  fig.align = "center"
+)
+
+library(tidyverse)
+library(knitr)
+library(showtext)
+
+font_add_google("Noto Serif JP", "notojp")
+showtext_auto()
+
+# データはこの .Rmd と同じフォルダに置き、相対パスで読み込む
+# 例：d <- readRDS("./ssdse_clean_sample_2018_2023.rds")
+# 例：d <- read_csv("./mydata.csv")
+# 必要に応じて、データ前処理すること。
+```
+
+**【要旨】**
+
+記事の要点を3行程度で書く。読者はまずここしか読まない。
+
+
+## 【本文の見出し（記事らしく）】
+
+```{r figure1, fig.width = 7, fig.height = 4.5}
+# メインの図1（ggplot2）
+# タイトルと出所は labs() で図の中に書き込む
+```
+
+```{r figure2, fig.width = 7, fig.height = 4.5}
+# メインの図2（ggplot2）
+# タイトルと出所は labs() で図の中に書き込む
+# Chunkは適宜追加や削除
+```
+
+
+図から何が読み取れるか、その背景には何があるかを、読者に伝わる言葉で書く。数値の解釈と限界も忘れずに。
+
+- 何を比較しているのか
+- なぜその図を作成したのか
+- 図から何が読み取れるのか
+- データ可視化によって得られる独自の知見があるか
+
+```{r table}
+# 必要なら補足の表をここに（knitr::kable() で整形する）
+# 例：kable(summary_table, col.names = c("年", "平均"), digits = 2)
+```
+
