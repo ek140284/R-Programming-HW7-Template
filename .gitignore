@@ -1,0 +1,23 @@
+# ---- R セッションの残留ファイル（コミット不要）----
+.Rhistory
+.RData
+.Rapp.history
+.Ruserdata
+
+# ---- RStudio プロジェクトの一時ファイル ----
+.Rproj.user/
+
+# ---- knit のキャッシュ（中間生成物）----
+*_cache/
+
+# ---- macOS システムファイル ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ---- Windows システムファイル ----
+Thumbs.db
+Desktop.ini
+
+# 注意：.Rmd / .R / .html は課題提出に必要なファイルのため、無視ルールに追加しないこと
